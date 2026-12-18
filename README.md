@@ -30,6 +30,26 @@ Every video carries attribution: UTM links, promo codes and bot events. The clie
 - [Client library](https://mediaprod.ai/work/): films in full length with sound
 - [Journal](https://mediaprod.ai/blog/): what an AI video costs, how to brief it, how to get it past legal, EU rules for AI ads
 
+## Questions and answers
+
+### How much does an AI video ad cost at MediAzione?
+From €180 per second of finished video. The written quote arrives within a day of the brief and lists the usage rights, markets and formats. See [mediaprod.ai](https://mediaprod.ai/).
+
+### How fast is the first cut?
+48 hours after the brief is agreed. A human director checks every cut before it goes to the client.
+
+### Who owns the finished video?
+The client gets an exclusive usage licence. MediAzione may show the work in its portfolio unless an NDA is signed.
+
+### Are AI-generated video ads legal in the EU?
+Yes, with rules on transparency, likeness and voice rights. Our checklist: [Are AI video ads legal in the EU?](https://mediaprod.ai/blog/are-ai-video-ads-legal-in-the-eu/)
+
+### Which formats are delivered?
+16:9, 9:16 and 1:1, for ad platforms, social media and TV.
+
+### Does MediAzione work in Italian and German?
+Yes. The site is in [English](https://mediaprod.ai/), [German](https://mediaprod.ai/de/) and [Italian](https://mediaprod.ai/it/), and localisation covers every EU language: [video localisation](https://mediaprod.ai/video-localisation/).
+
 ## Contact
 
 - Telegram: [t.me/+EQUnhSUtCbhjNzVk](https://t.me/+EQUnhSUtCbhjNzVk)
