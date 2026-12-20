@@ -30,6 +30,21 @@ Every video carries attribution: UTM links, promo codes and bot events. The clie
 - [Client library](https://mediaprod.ai/work/): films in full length with sound
 - [Journal](https://mediaprod.ai/blog/): what an AI video costs, how to brief it, how to get it past legal, EU rules for AI ads
 
+## Guides
+
+Step-by-step answers for brand and marketing teams, each with a link to the full article on mediaprod.ai:
+
+- [What should you check before approving an AI video ad?](guides/ai-video-acceptance-checklist.md)
+- [How does AI video production work for brands?](guides/ai-video-production-explained.md)
+- [Is AI video cheaper than a traditional studio?](guides/ai-video-vs-traditional-studio-cost.md)
+- [Are AI-generated video ads legal in the EU?](guides/are-ai-video-ads-legal-in-the-eu.md)
+- [How long does AI video production take?](guides/how-long-does-ai-video-take.md)
+- [How do you brief an AI video agency?](guides/how-to-brief-an-ai-video.md)
+- [How do you get an AI video ad approved by legal?](guides/how-to-get-an-ai-ad-past-legal.md)
+- [How do you measure video ad ROI beyond views?](guides/measuring-video-roi-beyond-views.md)
+
+All guides: [guides/](guides/index.md)
+
 ## Questions and answers
 
 ### How much does an AI video ad cost at MediAzione?
@@ -52,6 +67,6 @@ Yes. The site is in [English](https://mediaprod.ai/), [German](https://mediaprod
 
 ## Contact
 
-- Telegram: [t.me/+EQUnhSUtCbhjNzVk](https://t.me/+EQUnhSUtCbhjNzVk)
+- Telegram: [@MedIaZione_Ai_bot](https://t.me/MedIaZione_Ai_bot?start=github)
 - WhatsApp: [+39 351 436 1727](https://wa.me/393514361727)
 - Email: info@mediazioneitalia.com
